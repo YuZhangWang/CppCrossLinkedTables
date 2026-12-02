@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/62CrossLinkedTables` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppCrossLinkedTables`](https://github.com/YuZhangWang/CppCrossLinkedTables) |
-| 配套博客 | [Cross Linked Tables](https://yuzhang.wang/project-cpp-cross-linked-tables/) |
+| 配套博客 | [Cross Linked Tables](https://yuzhang.wang/187-cpp-cross-linked-tables/) |
 
 ## 目录结构
 
@@ -137,7 +137,7 @@ public:
 
 ## 相关文章
 
-- 博客文章：[Cross Linked Tables](https://yuzhang.wang/project-cpp-cross-linked-tables/)
+- 博客文章：[Cross Linked Tables](https://yuzhang.wang/187-cpp-cross-linked-tables/)
 - GitHub 仓库：[CppCrossLinkedTables](https://github.com/YuZhangWang/CppCrossLinkedTables)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
